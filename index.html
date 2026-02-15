@@ -1,0 +1,240 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Projeto LPT 2026 - Cartografia do Letramento</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+    <style>
+        .tab-active { border-bottom: 4px solid #4f46e5; color: #4f46e5; }
+    </style>
+</head>
+<body class="bg-gray-50 text-gray-900 font-sans">
+
+    <header class="bg-indigo-900 text-white py-10 px-6 shadow-xl">
+        <div class="max-w-6xl mx-auto">
+            <h1 class="text-3xl md:text-5xl font-extrabold uppercase tracking-tighter mb-2">
+                Cartografia do Letramento
+            </h1>
+            <p class="text-xl md:text-2xl text-indigo-200 italic mb-6">
+                "Mapeando as Palavras, Histórias e Práticas de Leitura e Escrita de Salinas da Margarida"
+            </p>
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-4 text-sm">
+                <div class="bg-indigo-800 p-3 rounded-lg border border-indigo-700">
+                    <span class="block text-indigo-300 font-bold uppercase">Escola</span>
+                    Januário Eleodoro de Lima 
+                </div>
+                <div class="bg-indigo-800 p-3 rounded-lg border border-indigo-700">
+                    <span class="block text-indigo-300 font-bold uppercase">Professor</span>
+                    Sérgio Araújo
+                </div>
+                <div class="bg-indigo-800 p-3 rounded-lg border border-indigo-700">
+                    <span class="block text-indigo-300 font-bold uppercase">Período</span>
+                    02 de março a 19 de novembro de 2026
+                </div>
+                <div class="bg-indigo-800 p-3 rounded-lg border border-indigo-700">
+                    <span class="block text-indigo-300 font-bold uppercase">Carga Horária</span>
+                    34 semanas (34 aulas de 90 min)
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <nav class="bg-white sticky top-0 z-50 border-b border-gray-200 overflow-x-auto shadow-sm">
+        <div class="max-w-6xl mx-auto flex whitespace-nowrap px-4">
+            <button onclick="scrollToSection('fundamentacao')" class="px-6 py-4 font-bold hover:text-indigo-600 transition">Fundamentação</button>
+            <button onclick="scrollToSection('objetivos')" class="px-6 py-4 font-bold hover:text-indigo-600 transition">Objetivos & BNCC</button>
+            <button onclick="scrollToSection('cronologia')" class="px-6 py-4 font-bold hover:text-indigo-600 transition">Fases & Cronograma</button>
+            <button onclick="scrollToSection('progressao')" class="px-6 py-4 font-bold hover:text-indigo-600 transition">Progressão Curricular</button>
+            <button onclick="scrollToSection('avaliacao')" class="px-6 py-4 font-bold hover:text-indigo-600 transition">Avaliação</button>
+        </div>
+    </nav>
+
+    <main class="max-w-6xl mx-auto p-6 space-y-12">
+
+        <section id="fundamentacao" class="bg-white p-8 rounded-2xl shadow-sm border border-gray-100">
+            <h2 class="text-2xl font-bold text-indigo-900 mb-6 flex items-center">
+                <i class="fas fa-book-open mr-3"></i> Justificativa 
+            </h2>
+            <div class="prose prose-indigo max-w-none text-gray-700 space-y-4">
+                <p>Este projeto propõe uma Cartografia do Letramento que transcende o mapeamento geográfico tradicional. Em vez de rios e relevo, mapearemos os fluxos de significados, os territórios de leitura e as práticas textuais que circulam na comunidade de Salinas da Margarida.</p>
+                <p>Fundamentado nos Novos Estudos do Letramento (Street, Barton) e na Pedagogia Freireana, parte da premissa de que <strong>"a leitura de mundo precede a leitura da palavra"</strong>. A proposta é validar a cultura local, demonstrando que a comunidade — pescadores, marisqueiras, comerciantes, religiosos, estudantes — produz e consome escrita, ainda que de formas distintas daquelas sacralizadas pela escola.</p>
+                <div class="grid md:grid-cols-3 gap-6 mt-8">
+                    <div class="bg-indigo-50 p-5 rounded-xl border border-indigo-100">
+                        <h4 class="font-bold text-indigo-800 mb-2">Pertencimento</h4>
+                        <p class="text-sm">O aluno vê sua realidade (anotação da maré, caderno de fiado, leitura bíblica) como objeto de conhecimento válido.</p>
+                    </div>
+                    <div class="bg-indigo-50 p-5 rounded-xl border border-indigo-100">
+                        <h4 class="font-bold text-indigo-800 mb-2">Criticidade</h4>
+                        <p class="text-sm">Análise das relações de poder mediadas pela escrita: quem escreve as leis e quem precisa de mediadores?</p>
+                    </div>
+                    <div class="bg-indigo-50 p-5 rounded-xl border border-indigo-100">
+                        <h4 class="font-bold text-indigo-800 mb-2">Uso da Tecnologia</h4>
+                        <p class="text-sm">O "Atlas Digital" coloca a inclusão digital a serviço da memória local.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="objetivos" class="space-y-6">
+            <div class="bg-indigo-900 text-white p-8 rounded-2xl">
+                <h2 class="text-2xl font-bold mb-4 italic">Objetivo Geral</h2>
+                <p class="text-lg">Desenvolver as competências de leitura, escrita, oralidade e letramento digital através da investigação etnográfica das práticas de linguagem da comunidade, culminando na produção de uma cartografia visual e virtual.</p>
+            </div>
+
+            <div class="grid md:grid-cols-2 gap-6">
+                <div class="bg-white p-6 rounded-2xl shadow-sm border border-gray-100">
+                    <h3 class="text-xl font-bold text-indigo-900 mb-4">Objetivos Específicos</h3>
+                    <ul class="space-y-3 text-gray-700">
+                        <li class="flex items-start"><i class="fas fa-search mt-1 text-indigo-500 mr-3"></i> <strong>Investigar:</strong> Identificar práticas fora da escola.</li>
+                        <li class="flex items-start"><i class="fas fa-pen mt-1 text-indigo-500 mr-3"></i> <strong>Produzir:</strong> Escrita autoral em diversos gêneros.</li>
+                        <li class="flex items-start"><i class="fas fa-language mt-1 text-indigo-500 mr-3"></i> <strong>Analisar:</strong> Compreender variações linguísticas.</li>
+                        <li class="flex items-start"><i class="fas fa-globe mt-1 text-indigo-500 mr-3"></i> <strong>Publicar:</strong> Alimentar o "Atlas Digital".</li>
+                    </ul>
+                </div>
+                <div class="bg-white p-6 rounded-2xl shadow-sm border border-gray-100">
+                    <h3 class="text-xl font-bold text-indigo-900 mb-4">Habilidades BNCC </h3>
+                    <div class="space-y-2">
+                        <span class="inline-block bg-gray-100 text-gray-700 px-3 py-1 rounded-full text-xs font-bold mr-2">EF69LP06 </span>
+                        <span class="inline-block bg-gray-100 text-gray-700 px-3 py-1 rounded-full text-xs font-bold mr-2">EF69LP07 </span>
+                        <span class="inline-block bg-gray-100 text-gray-700 px-3 py-1 rounded-full text-xs font-bold mr-2">EF69LP30 </span>
+                        <span class="inline-block bg-gray-100 text-gray-700 px-3 py-1 rounded-full text-xs font-bold">EF89LP12 </span>
+                    </div>
+                    <p class="text-xs text-gray-500 mt-4 italic">Foco em produção multimídia, variedades linguísticas e pesquisa de campo.</p>
+                </div>
+            </div>
+        </section>
+
+        <section id="cronologia" class="bg-white p-4 md:p-8 rounded-2xl shadow-sm border border-gray-100">
+            <h2 class="text-2xl font-bold text-indigo-900 mb-6">Cronograma de Atividades </h2>
+            
+            <div class="overflow-x-auto">
+                <table class="w-full text-sm text-left border-collapse">
+                    <thead>
+                        <tr class="bg-indigo-50 text-indigo-900 border-b-2 border-indigo-200">
+                            <th class="p-3 font-bold">Sem.</th>
+                            <th class="p-3 font-bold">Fase </th>
+                            <th class="p-3 font-bold">Conteúdo / Atividade </th>
+                            <th class="p-3 font-bold">Recursos </th>
+                        </tr>
+                    </thead>
+                    <tbody class="divide-y divide-gray-100">
+                        <tr><td class="p-3">1</td><td class="p-3">Fase 1</td><td class="p-3">Apresentação: Letramento Social vs Escolar</td><td class="p-3">Projetor; Artefatos locais</td></tr>
+                        <tr class="bg-gray-50"><td class="p-3">2</td><td class="p-3">Fase 1</td><td class="p-3">Oficina: Como fazer um Diário de Campo</td><td class="p-3">Cadernos; Exemplos</td></tr>
+                        <tr><td class="p-3">3</td><td class="p-3">Fase 1</td><td class="p-3">Formação das Equipes e Territórios</td><td class="p-3">Mapa de Salinas</td></tr>
+                        <tr class="bg-gray-50"><td class="p-3">4</td><td class="p-3">Fase 1</td><td class="p-3">Planejamento: Perguntas Norteadoras</td><td class="p-3">Quadro; Cadernos</td></tr>
+                        <tr><td class="p-3">5</td><td class="p-3">Fase 1</td><td class="p-3">Oficina de Fotografia Documental (Celular)</td><td class="p-3">Celulares dos alunos</td></tr>
+                        <tr class="bg-gray-50"><td class="p-3">6</td><td class="p-3">Fase 1</td><td class="p-3">Oficina de Entrevista e Roteiros</td><td class="p-3">Gravadores/Celulares</td></tr>
+                        <tr><td class="p-3">7-8</td><td class="p-3">Fase 1</td><td class="p-3">Saídas de Campo e Coleta de Dados</td><td class="p-3">Diários; Termo de Consentimento</td></tr>
+                        <tr class="bg-gray-50"><td class="p-3">9</td><td class="p-3">Fase 1</td><td class="p-3">Atividade: Arqueologia da Mochila</td><td class="p-3">Artefatos dos alunos</td></tr>
+                        <tr><td class="p-3">10</td><td class="p-3">Fase 1</td><td class="p-3">Socialização das descobertas</td><td class="p-3">Projetor; Fotos</td></tr>
+                        <tr class="bg-gray-50"><td class="p-3">11-12</td><td class="p-3">Fase 1</td><td class="p-3">Transcrição e Catalogação de Dados</td><td class="p-3">Áudios; Cartolinas</td></tr>
+                        <tr><td class="p-3">13</td><td class="p-3">Fase 1</td><td class="p-3">Primeiro esboço do Mapa Físico</td><td class="p-3">Papel Kraft; Fotos</td></tr>
+                        <tr class="bg-indigo-50 font-bold"><td colspan="4" class="p-3 text-center uppercase tracking-widest text-xs">Transição para Produção Textual (Fase 2) [cite: 25]</td></tr>
+                        <tr><td class="p-3">14-15</td><td class="p-3">Fase 2</td><td class="p-3">Gênero: Relato de Campo (1ª Versão)</td><td class="p-3">Exemplos; Diários</td></tr>
+                        <tr class="bg-gray-50"><td class="p-3">16</td><td class="p-3">Fase 2</td><td class="p-3">Análise Linguística: Variação na Fala</td><td class="p-3">Transcrições</td></tr>
+                        <tr><td class="p-3">17-18</td><td class="p-3">Fase 2</td><td class="p-3">Transformando Oralidade em Gêneros Diversos</td><td class="p-3">Ficha de avaliação por pares</td></tr>
+                        <tr class="bg-gray-50"><td class="p-3">19-20</td><td class="p-3">Fase 2</td><td class="p-3">Produção Diferenciada (Crônicas/Artigos)</td><td class="p-3">Atendimento individual</td></tr>
+                        <tr><td class="p-3">21-23</td><td class="p-3">Fase 2</td><td class="p-3">Oficinas de Revisão (Coesão/Ortografia)</td><td class="p-3">Checklist de revisão</td></tr>
+                        <tr class="bg-gray-50"><td class="p-3">24</td><td class="p-3">Fase 2</td><td class="p-3">Reescrita: Versões Finais</td><td class="p-3">Feedback recebido</td></tr>
+                        <tr class="bg-indigo-50 font-bold"><td colspan="4" class="p-3 text-center uppercase tracking-widest text-xs">Tecnologia e Socialização (Fase 3) [cite: 25]</td></tr>
+                        <tr><td class="p-3">25</td><td class="p-3">Fase 3</td><td class="p-3">Curadoria: Seleção de Textos e Fotos</td><td class="p-3">Critérios de seleção</td></tr>
+                        <tr class="bg-gray-50"><td class="p-3">26-27</td><td class="p-3">Fase 3</td><td class="p-3">Digitalização e Inserção no Atlas Digital</td><td class="p-3">Lab de Informática; PWA/Maps</td></tr>
+                        <tr><td class="p-3">28</td><td class="p-3">Fase 3</td><td class="p-3">Podcast "Vozes de Salinas" (Acessibilidade)</td><td class="p-3">Celulares; Espaço Silencioso</td></tr>
+                        <tr class="bg-gray-50"><td class="p-3">29</td><td class="p-3">Fase 3</td><td class="p-3">Criação de QR Codes para a Cidade</td><td class="p-3">Gerador de QR; Impressora</td></tr>
+                    </tbody>
+                </table>
+            </div>
+        </section>
+
+        <section id="progressao" class="space-y-6">
+            <h2 class="text-2xl font-bold text-center text-indigo-900 uppercase">Progressão Curricular por Ano </h2>
+            <div class="grid md:grid-cols-2 lg:grid-cols-4 gap-4">
+                <div class="bg-blue-600 text-white p-5 rounded-xl shadow-lg">
+                    <h3 class="font-bold border-b border-blue-400 pb-2 mb-3 uppercase">6º Ano</h3>
+                    <p class="text-xs font-bold mb-2">Foco: Memória e Objeto</p>
+                    <p class="text-xs opacity-90 italic">Gêneros: Relato oral, entrevista, legenda e lista de maré.</p>
+                </div>
+                <div class="bg-emerald-600 text-white p-5 rounded-xl shadow-lg">
+                    <h3 class="font-bold border-b border-emerald-400 pb-2 mb-3 uppercase">7º Ano</h3>
+                    <p class="text-xs font-bold mb-2">Foco: Espaço e Tradição</p>
+                    <p class="text-xs opacity-90 italic">Gêneros: Notícia de bairro, cordel e verbetes locais.</p>
+                </div>
+                <div class="bg-amber-600 text-white p-5 rounded-xl shadow-lg">
+                    <h3 class="font-bold border-b border-amber-400 pb-2 mb-3 uppercase">8º Ano</h3>
+                    <p class="text-xs font-bold mb-2">Foco: Trabalho e Técnica</p>
+                    <p class="text-xs opacity-90 italic">Gêneros: Relatório, crônica e tutorial de saberes.</p>
+                </div>
+                <div class="bg-rose-600 text-white p-5 rounded-xl shadow-lg">
+                    <h3 class="font-bold border-b border-rose-400 pb-2 mb-3 uppercase">9º Ano</h3>
+                    <p class="text-xs font-bold mb-2">Foco: Identidade e Poder</p>
+                    <p class="text-xs opacity-90 italic">Gêneros: Artigo de opinião, carta aberta e podcast.</p>
+                </div>
+            </div>
+        </section>
+
+        <section id="avaliacao" class="bg-gray-900 text-white p-8 rounded-3xl shadow-2xl">
+            <h2 class="text-3xl font-bold mb-8 flex items-center">
+                <i class="fas fa-check-double text-indigo-400 mr-4"></i> Sistema de Avaliação 
+            </h2>
+            <div class="grid md:grid-cols-2 gap-10">
+                <div class="space-y-4">
+                    <h3 class="text-indigo-400 font-bold uppercase tracking-widest text-sm">Princípios </h3>
+                    <ul class="space-y-2 text-gray-300">
+                        <li>• Avaliação processual e formativa </li>
+                        <li>• Valorização do processo e do produto </li>
+                        <li>• Autoavaliação e avaliação entre pares </li>
+                    </ul>
+                    
+                    <h3 class="text-indigo-400 font-bold uppercase tracking-widest text-sm mt-6">Processo (Observação) </h3>
+                    <ul class="space-y-2 text-gray-300">
+                        <li>• Diário do Cartógrafo (regularidade) </li>
+                        <li>• Engajamento no trabalho de campo </li>
+                        <li>• Colaboração em equipe </li>
+                    </ul>
+                </div>
+                <div class="bg-gray-800 p-6 rounded-2xl border border-gray-700">
+                    <h3 class="text-indigo-400 font-bold uppercase tracking-widest text-sm mb-4">Autoavaliação Reflexiva </h3>
+                    <p class="text-sm italic text-gray-400 mb-4">"O que aprendi sobre minha comunidade? Como evoluí como leitor/escritor?" </p>
+                    <h3 class="text-indigo-400 font-bold uppercase tracking-widest text-sm mb-4">Avaliação Coletiva </h3>
+                    <p class="text-sm text-gray-300">Roda de avaliação final: "O que funcionou? Qual o impacto na comunidade?" </p>
+                </div>
+            </div>
+        </section>
+
+        <section class="border-t border-gray-200 pt-8 pb-12">
+            <h2 class="text-xl font-bold text-gray-500 mb-6 uppercase tracking-widest">Referências Bibliográficas </h2>
+            <ul class="text-xs text-gray-600 space-y-2 font-mono">
+                <li>FREIRE, Paulo. A importância do ato de ler. São Paulo: Cortez, 1989.</li>
+                <li>STREET, Brian V. Letramentos sociais. São Paulo: Parábola, 2014.</li>
+                <li>SOARES, Magda. Letramento: um tema em três gêneros. Belo Horizonte: Autêntica, 1998.</li>
+                <li>BRASIL. MEC. Base Nacional Comum Curricular (BNCC). 2018.</li>
+            </ul>
+        </section>
+
+    </main>
+
+    <footer class="bg-white border-t border-gray-200 py-10 px-6 text-center">
+        <p class="text-gray-400 text-sm font-bold uppercase tracking-widest">
+            © 2026 Projeto Pedagógico Anual - LPT Profº Sérgio Araújo
+        </p>
+    </footer>
+
+    <script>
+        function scrollToSection(id) {
+            const element = document.getElementById(id);
+            const offset = 80; // Compensação para o menu sticky
+            const bodyRect = document.body.getBoundingClientRect().top;
+            const elementRect = element.getBoundingClientRect().top;
+            const elementPosition = elementRect - bodyRect;
+            const offsetPosition = elementPosition - offset;
+
+            window.scrollTo({
+                top: offsetPosition,
+                behavior: 'smooth'
+            });
+        }
+    </script>
+</body>
+</html>
